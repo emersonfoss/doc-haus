@@ -1,0 +1,4 @@
+# Headless Understand-Anything analysis includes Rust module roots.
+!Cargo.toml
+!Cargo.lock
+!*.rs

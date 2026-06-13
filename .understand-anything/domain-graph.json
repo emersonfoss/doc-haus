@@ -1,0 +1,1215 @@
+{
+  "version": "1.0.0",
+  "project": {
+    "name": "opencode",
+    "languages": [
+      "aac",
+      "astro",
+      "config",
+      "css",
+      "dockerfile",
+      "docx",
+      "html",
+      "icns",
+      "javascript",
+      "json",
+      "jsonc",
+      "markdown",
+      "nix",
+      "patch",
+      "powershell",
+      "shell",
+      "snap",
+      "sql",
+      "toml",
+      "txt",
+      "typescript",
+      "unknown",
+      "webmanifest",
+      "xml",
+      "yaml"
+    ],
+    "frameworks": [
+      "Docker",
+      "GitHub Actions"
+    ],
+    "description": "AI-powered development tool",
+    "analyzedAt": "2026-06-13T02:50:11.302788+00:00",
+    "gitCommitHash": "bc2dda20920aafe859768112c245652b7101aec8"
+  },
+  "nodes": [
+    {
+      "id": "domain:opencode",
+      "type": "domain",
+      "name": "opencode",
+      "summary": "AI-powered development tool",
+      "tags": [
+        "domain-map"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entities": [],
+        "businessRules": [],
+        "crossDomainInteractions": []
+      }
+    },
+    {
+      "id": "flow:github-source",
+      "type": "flow",
+      "name": ".github Source",
+      "summary": "Files grouped under .github source for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:github-source:codeowners",
+      "type": "step",
+      "name": "CODEOWNERS",
+      "filePath": ".github/CODEOWNERS",
+      "summary": "Unknown source file at `.github/CODEOWNERS`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".github/CODEOWNERS",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:github-source:team-members",
+      "type": "step",
+      "name": "TEAM_MEMBERS",
+      "filePath": ".github/TEAM_MEMBERS",
+      "summary": "Unknown source file at `.github/TEAM_MEMBERS`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".github/TEAM_MEMBERS",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:husky-source",
+      "type": "flow",
+      "name": ".husky Source",
+      "summary": "Files grouped under .husky source for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:husky-source:pre-push",
+      "type": "step",
+      "name": "pre-push",
+      "filePath": ".husky/pre-push",
+      "summary": "Unknown source file at `.husky/pre-push`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".husky/pre-push",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:opencode-source",
+      "type": "flow",
+      "name": ".opencode Source",
+      "summary": "Files grouped under .opencode source for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:opencode-source:env-d-ts",
+      "type": "step",
+      "name": "env.d.ts",
+      "filePath": ".opencode/env.d.ts",
+      "summary": "Typescript source file at `.opencode/env.d.ts`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".opencode/env.d.ts",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:opencode-source:tui-smoke-tsx",
+      "type": "step",
+      "name": "tui-smoke.tsx",
+      "filePath": ".opencode/plugins/tui-smoke.tsx",
+      "summary": "Typescript source file at `.opencode/plugins/tui-smoke.tsx` with 24 functions.",
+      "tags": [
+        "step",
+        "source",
+        "functions"
+      ],
+      "complexity": "complex",
+      "domainMeta": {
+        "entryPoint": ".opencode/plugins/tui-smoke.tsx",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:opencode-source:github-pr-search-ts",
+      "type": "step",
+      "name": "github-pr-search.ts",
+      "filePath": ".opencode/tool/github-pr-search.ts",
+      "summary": "Typescript source file at `.opencode/tool/github-pr-search.ts` with 1 functions.",
+      "tags": [
+        "step",
+        "source",
+        "functions"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": ".opencode/tool/github-pr-search.ts",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:opencode-source:github-triage-ts",
+      "type": "step",
+      "name": "github-triage.ts",
+      "filePath": ".opencode/tool/github-triage.ts",
+      "summary": "Typescript source file at `.opencode/tool/github-triage.ts` with 3 functions.",
+      "tags": [
+        "step",
+        "source",
+        "functions"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": ".opencode/tool/github-triage.ts",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:understand-anything-source",
+      "type": "flow",
+      "name": ".understand-anything Source",
+      "summary": "Files grouped under .understand-anything source for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:understand-anything-source:understandignore",
+      "type": "step",
+      "name": ".understandignore",
+      "filePath": ".understand-anything/.understandignore",
+      "summary": "Unknown source file at `.understand-anything/.understandignore`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".understand-anything/.understandignore",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:configuration-and-operations",
+      "type": "flow",
+      "name": "Configuration and Operations",
+      "summary": "Files grouped under configuration and operations for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:configuration-and-operations:bug-report-yml",
+      "type": "step",
+      "name": "bug-report.yml",
+      "filePath": ".github/ISSUE_TEMPLATE/bug-report.yml",
+      "summary": "Configuration file for the yaml toolchain or runtime at `.github/ISSUE_TEMPLATE/bug-report.yml`.",
+      "tags": [
+        "step",
+        "configuration"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": ".github/ISSUE_TEMPLATE/bug-report.yml",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:configuration-and-operations:config-yml",
+      "type": "step",
+      "name": "config.yml",
+      "filePath": ".github/ISSUE_TEMPLATE/config.yml",
+      "summary": "Configuration file for the yaml toolchain or runtime at `.github/ISSUE_TEMPLATE/config.yml`.",
+      "tags": [
+        "step",
+        "configuration"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".github/ISSUE_TEMPLATE/config.yml",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:configuration-and-operations:feature-request-yml",
+      "type": "step",
+      "name": "feature-request.yml",
+      "filePath": ".github/ISSUE_TEMPLATE/feature-request.yml",
+      "summary": "Configuration file for the yaml toolchain or runtime at `.github/ISSUE_TEMPLATE/feature-request.yml`.",
+      "tags": [
+        "step",
+        "configuration"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".github/ISSUE_TEMPLATE/feature-request.yml",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:configuration-and-operations:question-yml",
+      "type": "step",
+      "name": "question.yml",
+      "filePath": ".github/ISSUE_TEMPLATE/question.yml",
+      "summary": "Configuration file for the yaml toolchain or runtime at `.github/ISSUE_TEMPLATE/question.yml`.",
+      "tags": [
+        "step",
+        "configuration"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".github/ISSUE_TEMPLATE/question.yml",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:configuration-and-operations:action-yml",
+      "type": "step",
+      "name": "action.yml",
+      "filePath": ".github/actions/setup-bun/action.yml",
+      "summary": "Configuration file for the yaml toolchain or runtime at `.github/actions/setup-bun/action.yml`.",
+      "tags": [
+        "step",
+        "configuration"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": ".github/actions/setup-bun/action.yml",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:data-and-interface-schemas",
+      "type": "flow",
+      "name": "Data and Interface Schemas",
+      "summary": "Files grouped under data and interface schemas for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:data-and-interface-schemas:migration-sql",
+      "type": "step",
+      "name": "migration.sql",
+      "filePath": "packages/console/core/migrations/20250902065410_fluffy_raza/migration.sql",
+      "summary": "Data or schema artifact defining project structures at `packages/console/core/migrations/20250902065410_fluffy_raza/migration.sql`.",
+      "tags": [
+        "step",
+        "schema-definition"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "packages/console/core/migrations/20250902065410_fluffy_raza/migration.sql",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:data-and-interface-schemas:migration-sql",
+      "type": "step",
+      "name": "migration.sql",
+      "filePath": "packages/console/core/migrations/20250903035359_serious_whistler/migration.sql",
+      "summary": "Data or schema artifact defining project structures at `packages/console/core/migrations/20250903035359_serious_whistler/migration.sql`.",
+      "tags": [
+        "step",
+        "schema-definition"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "packages/console/core/migrations/20250903035359_serious_whistler/migration.sql",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:data-and-interface-schemas:migration-sql",
+      "type": "step",
+      "name": "migration.sql",
+      "filePath": "packages/console/core/migrations/20250911133331_violet_loners/migration.sql",
+      "summary": "Data or schema artifact defining project structures at `packages/console/core/migrations/20250911133331_violet_loners/migration.sql`.",
+      "tags": [
+        "step",
+        "schema-definition"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "packages/console/core/migrations/20250911133331_violet_loners/migration.sql",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:data-and-interface-schemas:migration-sql",
+      "type": "step",
+      "name": "migration.sql",
+      "filePath": "packages/console/core/migrations/20250911141957_dusty_clint_barton/migration.sql",
+      "summary": "Data or schema artifact defining project structures at `packages/console/core/migrations/20250911141957_dusty_clint_barton/migration.sql`.",
+      "tags": [
+        "step",
+        "schema-definition"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "packages/console/core/migrations/20250911141957_dusty_clint_barton/migration.sql",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:data-and-interface-schemas:migration-sql",
+      "type": "step",
+      "name": "migration.sql",
+      "filePath": "packages/console/core/migrations/20250911214917_first_mockingbird/migration.sql",
+      "summary": "Data or schema artifact defining project structures at `packages/console/core/migrations/20250911214917_first_mockingbird/migration.sql`.",
+      "tags": [
+        "step",
+        "schema-definition"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "packages/console/core/migrations/20250911214917_first_mockingbird/migration.sql",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:documentation",
+      "type": "flow",
+      "name": "Documentation",
+      "summary": "Files grouped under documentation for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:documentation:pull-request-template-md",
+      "type": "step",
+      "name": "pull_request_template.md",
+      "filePath": ".github/pull_request_template.md",
+      "summary": "Documentation file covering project context for `.github/pull_request_template.md`.",
+      "tags": [
+        "step",
+        "documentation"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".github/pull_request_template.md",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:documentation:duplicate-pr-md",
+      "type": "step",
+      "name": "duplicate-pr.md",
+      "filePath": ".opencode/agent/duplicate-pr.md",
+      "summary": "Documentation file covering project context for `.opencode/agent/duplicate-pr.md`.",
+      "tags": [
+        "step",
+        "documentation"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".opencode/agent/duplicate-pr.md",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:documentation:triage-md",
+      "type": "step",
+      "name": "triage.md",
+      "filePath": ".opencode/agent/triage.md",
+      "summary": "Documentation file covering project context for `.opencode/agent/triage.md`.",
+      "tags": [
+        "step",
+        "documentation"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".opencode/agent/triage.md",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:documentation:ai-deps-md",
+      "type": "step",
+      "name": "ai-deps.md",
+      "filePath": ".opencode/command/ai-deps.md",
+      "summary": "Documentation file covering project context for `.opencode/command/ai-deps.md`.",
+      "tags": [
+        "step",
+        "documentation"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".opencode/command/ai-deps.md",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:documentation:changelog-md",
+      "type": "step",
+      "name": "changelog.md",
+      "filePath": ".opencode/command/changelog.md",
+      "summary": "Documentation file covering project context for `.opencode/command/changelog.md`.",
+      "tags": [
+        "step",
+        "documentation"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".opencode/command/changelog.md",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:root-source",
+      "type": "flow",
+      "name": "Root Source",
+      "summary": "Files grouped under root source for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:root-source:gitattributes",
+      "type": "step",
+      "name": ".gitattributes",
+      "filePath": ".gitattributes",
+      "summary": "Unknown source file at `.gitattributes`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".gitattributes",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:root-source:gitleaksignore",
+      "type": "step",
+      "name": ".gitleaksignore",
+      "filePath": ".gitleaksignore",
+      "summary": "Unknown source file at `.gitleaksignore`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".gitleaksignore",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:root-source:prettierignore",
+      "type": "step",
+      "name": ".prettierignore",
+      "filePath": ".prettierignore",
+      "summary": "Unknown source file at `.prettierignore`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".prettierignore",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:root-source:flake-nix",
+      "type": "step",
+      "name": "flake.nix",
+      "filePath": "flake.nix",
+      "summary": "Nix source file at `flake.nix`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "flake.nix",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:root-source:install",
+      "type": "step",
+      "name": "install",
+      "filePath": "install",
+      "summary": "Unknown source file at `install`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "complex",
+      "domainMeta": {
+        "entryPoint": "install",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:tests",
+      "type": "flow",
+      "name": "Tests",
+      "summary": "Files grouped under tests for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:tests:openai-chat-streams-text-json",
+      "type": "step",
+      "name": "openai-chat-streams-text.json",
+      "filePath": "packages/core/test/fixtures/recordings/session-runner/openai-chat-streams-text.json",
+      "summary": "Configuration file for the json toolchain or runtime at `packages/core/test/fixtures/recordings/session-runner/openai-chat-streams-text.json`.",
+      "tags": [
+        "step",
+        "configuration",
+        "test"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "packages/core/test/fixtures/recordings/session-runner/openai-chat-streams-text.json",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:tests:multi-step-json",
+      "type": "step",
+      "name": "multi-step.json",
+      "filePath": "packages/http-recorder/test/fixtures/recordings/record-replay/multi-step.json",
+      "summary": "Configuration file for the json toolchain or runtime at `packages/http-recorder/test/fixtures/recordings/record-replay/multi-step.json`.",
+      "tags": [
+        "step",
+        "configuration",
+        "test"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "packages/http-recorder/test/fixtures/recordings/record-replay/multi-step.json",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:tests:retry-json",
+      "type": "step",
+      "name": "retry.json",
+      "filePath": "packages/http-recorder/test/fixtures/recordings/record-replay/retry.json",
+      "summary": "Configuration file for the json toolchain or runtime at `packages/http-recorder/test/fixtures/recordings/record-replay/retry.json`.",
+      "tags": [
+        "step",
+        "configuration",
+        "test"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "packages/http-recorder/test/fixtures/recordings/record-replay/retry.json",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:tests:writes-then-reads-cache-control-on-identical-second-call-json",
+      "type": "step",
+      "name": "writes-then-reads-cache-control-on-identical-second-call.json",
+      "filePath": "packages/llm/test/fixtures/recordings/anthropic-messages-cache/writes-then-reads-cache-control-on-identical-second-call.json",
+      "summary": "Configuration file for the json toolchain or runtime at `packages/llm/test/fixtures/recordings/anthropic-messages-cache/writes-then-reads-cache-control-on-identical-second-call.json`.",
+      "tags": [
+        "step",
+        "configuration",
+        "test"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "packages/llm/test/fixtures/recordings/anthropic-messages-cache/writes-then-reads-cache-control-on-identical-second-call.json",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:tests:accepts-malformed-assistant-tool-order-with-default-patch-json",
+      "type": "step",
+      "name": "accepts-malformed-assistant-tool-order-with-default-patch.json",
+      "filePath": "packages/llm/test/fixtures/recordings/anthropic-messages/accepts-malformed-assistant-tool-order-with-default-patch.json",
+      "summary": "Configuration file for the json toolchain or runtime at `packages/llm/test/fixtures/recordings/anthropic-messages/accepts-malformed-assistant-tool-order-with-default-patch.json`.",
+      "tags": [
+        "step",
+        "configuration",
+        "test"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "packages/llm/test/fixtures/recordings/anthropic-messages/accepts-malformed-assistant-tool-order-with-default-patch.json",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:apps-source",
+      "type": "flow",
+      "name": "apps Source",
+      "summary": "Files grouped under apps source for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:apps-source:index-html",
+      "type": "step",
+      "name": "index.html",
+      "filePath": "apps/web/index.html",
+      "summary": "Html source file at `apps/web/index.html`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "apps/web/index.html",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:apps-source:docxodus-6-4-0-patch",
+      "type": "step",
+      "name": "docxodus@6.4.0.patch",
+      "filePath": "apps/web/patches/docxodus@6.4.0.patch",
+      "summary": "Patch source file at `apps/web/patches/docxodus@6.4.0.patch`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "apps/web/patches/docxodus@6.4.0.patch",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:apps-source:app-tsx",
+      "type": "step",
+      "name": "App.tsx",
+      "filePath": "apps/web/src/App.tsx",
+      "summary": "Typescript source file at `apps/web/src/App.tsx` with 1 functions, 1 exports.",
+      "tags": [
+        "step",
+        "source",
+        "functions",
+        "exports"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "apps/web/src/App.tsx",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:apps-source:agents-ts",
+      "type": "step",
+      "name": "agents.ts",
+      "filePath": "apps/web/src/agents.ts",
+      "summary": "Typescript source file at `apps/web/src/agents.ts` with 1 functions, 9 exports.",
+      "tags": [
+        "step",
+        "source",
+        "functions",
+        "exports"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "apps/web/src/agents.ts",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:apps-source:ingest-ts",
+      "type": "step",
+      "name": "ingest.ts",
+      "filePath": "apps/web/src/api/ingest.ts",
+      "summary": "Typescript source file at `apps/web/src/api/ingest.ts` with 39 functions, 39 exports.",
+      "tags": [
+        "step",
+        "source",
+        "api-handler",
+        "functions"
+      ],
+      "complexity": "complex",
+      "domainMeta": {
+        "entryPoint": "apps/web/src/api/ingest.ts",
+        "entryType": "manual"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "domain:opencode",
+      "target": "flow:github-source",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:github-source",
+      "target": "step:github-source:codeowners",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:github-source",
+      "target": "step:github-source:team-members",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:opencode",
+      "target": "flow:husky-source",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:husky-source",
+      "target": "step:husky-source:pre-push",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:opencode",
+      "target": "flow:opencode-source",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:opencode-source",
+      "target": "step:opencode-source:env-d-ts",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:opencode-source",
+      "target": "step:opencode-source:tui-smoke-tsx",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:opencode-source",
+      "target": "step:opencode-source:github-pr-search-ts",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:opencode-source",
+      "target": "step:opencode-source:github-triage-ts",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:opencode",
+      "target": "flow:understand-anything-source",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:understand-anything-source",
+      "target": "step:understand-anything-source:understandignore",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:opencode",
+      "target": "flow:configuration-and-operations",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:configuration-and-operations",
+      "target": "step:configuration-and-operations:bug-report-yml",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:configuration-and-operations",
+      "target": "step:configuration-and-operations:config-yml",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:configuration-and-operations",
+      "target": "step:configuration-and-operations:feature-request-yml",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:configuration-and-operations",
+      "target": "step:configuration-and-operations:question-yml",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:configuration-and-operations",
+      "target": "step:configuration-and-operations:action-yml",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:opencode",
+      "target": "flow:data-and-interface-schemas",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:data-and-interface-schemas",
+      "target": "step:data-and-interface-schemas:migration-sql",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:data-and-interface-schemas",
+      "target": "step:data-and-interface-schemas:migration-sql",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:data-and-interface-schemas",
+      "target": "step:data-and-interface-schemas:migration-sql",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:data-and-interface-schemas",
+      "target": "step:data-and-interface-schemas:migration-sql",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:data-and-interface-schemas",
+      "target": "step:data-and-interface-schemas:migration-sql",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:opencode",
+      "target": "flow:documentation",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:documentation",
+      "target": "step:documentation:pull-request-template-md",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:documentation",
+      "target": "step:documentation:duplicate-pr-md",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:documentation",
+      "target": "step:documentation:triage-md",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:documentation",
+      "target": "step:documentation:ai-deps-md",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:documentation",
+      "target": "step:documentation:changelog-md",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:opencode",
+      "target": "flow:root-source",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:root-source",
+      "target": "step:root-source:gitattributes",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:root-source",
+      "target": "step:root-source:gitleaksignore",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:root-source",
+      "target": "step:root-source:prettierignore",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:root-source",
+      "target": "step:root-source:flake-nix",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:root-source",
+      "target": "step:root-source:install",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:opencode",
+      "target": "flow:tests",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:tests",
+      "target": "step:tests:openai-chat-streams-text-json",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:tests",
+      "target": "step:tests:multi-step-json",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:tests",
+      "target": "step:tests:retry-json",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:tests",
+      "target": "step:tests:writes-then-reads-cache-control-on-identical-second-call-json",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:tests",
+      "target": "step:tests:accepts-malformed-assistant-tool-order-with-default-patch-json",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:opencode",
+      "target": "flow:apps-source",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:apps-source",
+      "target": "step:apps-source:index-html",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:apps-source",
+      "target": "step:apps-source:docxodus-6-4-0-patch",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:apps-source",
+      "target": "step:apps-source:app-tsx",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:apps-source",
+      "target": "step:apps-source:agents-ts",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:apps-source",
+      "target": "step:apps-source:ingest-ts",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ],
+  "layers": [
+    {
+      "id": "layer:domain-flows",
+      "name": "Domain Flows",
+      "description": "Domain, flow, and step nodes derived from the repository knowledge graph.",
+      "nodeIds": [
+        "domain:opencode",
+        "flow:github-source",
+        "step:github-source:codeowners",
+        "step:github-source:team-members",
+        "flow:husky-source",
+        "step:husky-source:pre-push",
+        "flow:opencode-source",
+        "step:opencode-source:env-d-ts",
+        "step:opencode-source:tui-smoke-tsx",
+        "step:opencode-source:github-pr-search-ts",
+        "step:opencode-source:github-triage-ts",
+        "flow:understand-anything-source",
+        "step:understand-anything-source:understandignore",
+        "flow:configuration-and-operations",
+        "step:configuration-and-operations:bug-report-yml",
+        "step:configuration-and-operations:config-yml",
+        "step:configuration-and-operations:feature-request-yml",
+        "step:configuration-and-operations:question-yml",
+        "step:configuration-and-operations:action-yml",
+        "flow:data-and-interface-schemas",
+        "step:data-and-interface-schemas:migration-sql",
+        "step:data-and-interface-schemas:migration-sql",
+        "step:data-and-interface-schemas:migration-sql",
+        "step:data-and-interface-schemas:migration-sql",
+        "step:data-and-interface-schemas:migration-sql",
+        "flow:documentation",
+        "step:documentation:pull-request-template-md",
+        "step:documentation:duplicate-pr-md",
+        "step:documentation:triage-md",
+        "step:documentation:ai-deps-md",
+        "step:documentation:changelog-md",
+        "flow:root-source",
+        "step:root-source:gitattributes",
+        "step:root-source:gitleaksignore",
+        "step:root-source:prettierignore",
+        "step:root-source:flake-nix",
+        "step:root-source:install",
+        "flow:tests",
+        "step:tests:openai-chat-streams-text-json",
+        "step:tests:multi-step-json",
+        "step:tests:retry-json",
+        "step:tests:writes-then-reads-cache-control-on-identical-second-call-json",
+        "step:tests:accepts-malformed-assistant-tool-order-with-default-patch-json",
+        "flow:apps-source",
+        "step:apps-source:index-html",
+        "step:apps-source:docxodus-6-4-0-patch",
+        "step:apps-source:app-tsx",
+        "step:apps-source:agents-ts",
+        "step:apps-source:ingest-ts"
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "order": 1,
+      "title": "Domain Overview",
+      "description": "Top-level domain and derived flows for this repository.",
+      "nodeIds": [
+        "domain:opencode"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "issues": [],
+  "warnings": [],
+  "stats": {
+    "totalNodes": 8974,
+    "totalEdges": 11875,
+    "nodeTypes": {
+      "class": 138,
+      "config": 392,
+      "document": 869,
+      "file": 2774,
+      "function": 4632,
+      "pipeline": 27,
+      "service": 26,
+      "table": 116
+    },
+    "edgeTypes": {
+      "contains": 4785,
+      "imports": 7090
+    }
+  }
+}
